@@ -1,0 +1,10 @@
+# Büyük veri setini engelle
+chest_xray/
+*.zip
+*.rar
+
+# Python derleme ve önbellek dosyaları
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
